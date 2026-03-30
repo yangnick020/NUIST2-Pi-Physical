@@ -1,4 +1,7 @@
 # NUIST Quiz Game in Python
+Lab #2 Part1: Animal Quiz Game (Basic Version)
+Author: yangnick020
+Date: 2026/3/30
 def quiz():
     print("Welcome to the Animal Quiz!")
     print("Answer the following questions:")
